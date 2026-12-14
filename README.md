@@ -126,6 +126,7 @@ Hands-on projects covering vulnerability assessment, security monitoring, threat
 Add your completed certifications here:
 
 - Certified Blue Team Practitioner (CBTP) – The SecOps Group | March 2026
+- Cyber Security Entrance Exam (Score: 98) – Infotact Solutions & Quik Test
 - Certified Junior Web Application Penetration Tester – Sturtle Security Pvt. Ltd. | March 2026 | Certificate ID: ECR-01455
 - Certificate of Completion – Penetration Tester Internship – Deltaware Solution Private Limited | 2 Months
 
